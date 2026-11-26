@@ -173,3 +173,4 @@ Express automatically serves the compiled Vite `dist/` bundle (including `/embed
    - **Solution Implemented**: The `10x10` variant loads `Tent_8_8.glb` scaled proportionally (`1.25×`), and full/half **Left, Right, and Back Wall Panels** are procedurally fitted to the GLB leg bounding box using matching `fabric_Mat` normal maps and live 2D `CanvasTexture` synchronization.
 2. **Side & Back Valance UV Zones**: While `Roof` and `Front Valance` have independent artwork canvases mapped onto the GLB `fabric_Mat` UV atlas, the left/right/back valances share the canopy roof base color for visual continuity.
 3. **Mock Persistence**: Uploaded files are stored locally on disk (`server/src/uploads`), and mock Shopify carts / saved configurations are kept in memory on the Express server (designed behind clean service interfaces for drop-in S3 + Redis/PostgreSQL replacement).
+# Assessment-3d-
